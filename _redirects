@@ -5,3 +5,7 @@ https://crystalspringstrees.com/*     https://crystalspringstrees.ca/:splat  301
 https://www.crystalspringstrees.com/* https://crystalspringstrees.ca/:splat  301!
 https://albertasprucetrees.com/*      https://crystalspringstrees.ca/:splat  301!
 https://www.albertasprucetrees.com/*  https://crystalspringstrees.ca/:splat  301!
+
+# Keep repository-only files off the live site.
+/CLAUDE.md  /404.html  404!
+/README.md  /404.html  404!
