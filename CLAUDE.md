@@ -94,7 +94,27 @@ Check and **report but don't change** (Ryan decides):
 - Whether the live site loads, and whether the Jobber quote form script on `/contact/` is still
   present.
 
+## Monthly best-practice improvements
+
+Once a month, pick the **3–5 most valuable** improvements from the list below and make them in
+one pull request. Explain each in plain English (what changed, why it helps). Keep a running
+log in `docs/improvements-log.md` (date, change, pull request) and don't repeat finished work.
+
+- **Search (SEO):** titles under ~60 characters and descriptions under ~155, one `<h1>` per
+  page, sensible heading order, internal links between related pages and posts, `lastmod` in
+  `sitemap.xml` kept current, structured data where it fits (`LocalBusiness` on the home page,
+  `FAQPage` on the FAQ, `BlogPosting` on posts) using only facts already on the site.
+- **Speed:** `width`/`height` on images, `loading="lazy"` below the fold, `fetchpriority="high"`
+  on the hero image, no render-blocking extras, sensible cache headers in `netlify.toml`.
+- **Accessibility:** descriptive `alt` text, form and button labels, colour contrast, visible
+  focus styles, link text that makes sense on its own.
+- **Mobile and conversion:** tap targets, the quote and call buttons easy to find on every page,
+  phone numbers as `tel:` links.
+
+Limits: don't redesign the look, don't rewrite key sales copy (headline, pricing, guarantees)
+without asking, and don't add third-party scripts, trackers or plugins.
+
 ## Files that must never be public
 
-`CLAUDE.md` and `README.md` are blocked from the live site in `_redirects`. Keep it that way, and
+`CLAUDE.md`, `README.md` and `docs/` are blocked from the live site in `_redirects`. Keep it that way, and
 never commit passwords, API keys or customer information to this repository.
