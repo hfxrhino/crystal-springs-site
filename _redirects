@@ -1,0 +1,7 @@
+# Send every alternate domain / www to the primary. These only take effect once the
+# domains are added to this Netlify site (Domain management > Add domain alias).
+https://www.crystalspringstrees.ca/*  https://crystalspringstrees.ca/:splat  301!
+https://crystalspringstrees.com/*     https://crystalspringstrees.ca/:splat  301!
+https://www.crystalspringstrees.com/* https://crystalspringstrees.ca/:splat  301!
+https://albertasprucetrees.com/*      https://crystalspringstrees.ca/:splat  301!
+https://www.albertasprucetrees.com/*  https://crystalspringstrees.ca/:splat  301!
