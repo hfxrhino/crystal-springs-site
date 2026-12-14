@@ -1,7 +1,7 @@
 # Crystal Springs Trees website — instructions for Claude
 
 This repository is the live website for **crystalspringstrees.ca**, owned by Ryan Kennedy
-(ryan@crystalspringstrees.ca). It is a hand-coded static site. There is no build step:
+(admin@crystalspringstrees.ca). It is a hand-coded static site. There is no build step:
 Netlify publishes the repository root as-is (`netlify.toml` → `publish = "."`).
 
 ## How changes go live
