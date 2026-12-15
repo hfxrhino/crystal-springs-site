@@ -3,7 +3,7 @@
 One entry per change, newest month first. The website bot reads this before each monthly pass so it
 doesn't repeat finished work.
 
-## December 2026 — branch `bot/improvements-2026-12`
+## December 2026 — branch `bot/improvements-2026-12`, pull request #2
 
 | Date | Change | Why |
 |---|---|---|
